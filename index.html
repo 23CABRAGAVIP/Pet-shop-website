@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Paw Pet Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <h1>🐾 Happy Paw</h1>
+    <div>
+      <a onclick="showSection('home')">Home</a>
+      <a onclick="showSection('pets')">Pets</a>
+      <a onclick="showSection('products')">Products</a>
+      <a onclick="showCart()"> Cart (<span id="cartCount">0</span>)</a>
+      <a onclick="showSection('about')">Contact</a>
+    </div>
+  </div>
+
+  <!-- HOME -->
+  <section id="home" class="section">
+    <h2>Welcome to Happy Paw</h2>
+    <p>Your pet’s happiness starts here ❤️<br>
+
+<li>We bring you healthy, happy pets and everything they need under one roof.</li>
+<li>From playful puppies and cute kittens to colorful birds and beautiful fish,</li>
+<li>we have the perfect companion waiting for you.</li>
+</p>
+    <div class="grid">
+      <div class="card" onclick="openHome('pets')">
+        <img src="dog1.jpg">
+        <h4>Healthy Pets</h4>
+        <p>Vaccinated & cared</p>
+      </div>
+
+      <div class="card" onclick="openHome('food')">
+        <img src="food1.jpg">
+        <h4>Premium Food</h4>
+        <p>All breeds</p>
+      </div>
+
+      <div class="card" onclick="openHome('accessories')">
+        <img src="acc1.jpg">
+        <h4>Accessories</h4>
+        <p>Toys & beds</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PETS -->
+  <section id="pets" class="section hidden">
+    <h2> Pets</h2>
+    <div class="category">
+      <button onclick="showPetItems('dogs')">Dogs</button>
+      <button onclick="showPetItems('cats')">Cats</button>
+      <button onclick="showPetItems('birds')">Birds</button>
+      <button onclick="showPetItems('fishes')">Fishes</button>
+    </div>
+    <div id="petItems" class="grid"></div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section hidden">
+    <h2>Products</h2>
+    <div class="category">
+      <button onclick="showProductItems('food')">Food</button>
+      <button onclick="showProductItems('accessories')">Accessories</button>
+    </div>
+    <div id="productItems" class="grid"></div>
+  </section>
+
+  <!-- CART -->
+  <section id="cart" class="section hidden">
+    <h2>🛒 Your Cart</h2>
+    <div id="cartItems" class="grid"></div>
+    <h3>Total: ₹<span id="totalPrice">0</span></h3>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section hidden">
+    <h2>About Us</h2>
+    <p class="content">
+      Welcome to Happy Paws Pet Shop, your one-stop destination 
+      for everything your pet needs!<br>
+<br>
+We believe pets are not just animals — they are family members.
+ Our goal is to provide healthy and well-cared-for pets along
+  with high-quality food and accessories that make their lives better.<br>
+<br>
+At Happy Paws Pet Shop, you can find a wide variety of dogs, cats,
+birds, and fish, along with nutritious pet foods, toys, grooming products,
+and essential accessories. Every pet in our shop is handled with love and 
+care to ensure their safety and comfort.<br>
+<br>
+
+We are passionate about helping pet lovers choose the right companion 
+and the best products for their pets. Whether you are a first-time pet 
+owner or an experienced one, our friendly team is always here to guide 
+and support you<br>
+    </p>
+    <p>📍 Coimbatore | 📞 9876543210</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
